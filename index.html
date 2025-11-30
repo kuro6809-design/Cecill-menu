@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cecill Strip Club – Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top, #ff355d 0, #220011 40%, #050007 100%);
+      color: #fdfdfd;
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto 40px;
+      background: rgba(0, 0, 0, 0.75);
+      border-radius: 16px;
+      border: 1px solid rgba(255, 60, 120, 0.7);
+      box-shadow: 0 0 25px rgba(255, 50, 120, 0.5),
+                  0 0 65px rgba(255, 0, 90, 0.35);
+      padding: 20px 18px 32px;
+      backdrop-filter: blur(8px);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+      position: relative;
+      padding-top: 8px;
+    }
+
+    .brand-main {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #ffe6f2;
+      text-shadow: 0 0 12px rgba(255, 100, 160, 0.9),
+                   0 0 30px rgba(255, 0, 110, 0.8);
+    }
+
+    .brand-tagline {
+      font-size: 12px;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      margin-top: 4px;
+      color: #ff9ac7;
+    }
+
+    .divider {
+      width: 80px;
+      height: 2px;
+      margin: 16px auto 10px;
+      background: linear-gradient(90deg, transparent, #ff4c7f, transparent);
+      box-shadow: 0 0 12px rgba(255, 90, 140, 0.8);
+    }
+
+    h2.section-title {
+      margin: 24px 0 12px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #ffe3f2;
+    }
+
+    h3.group-title {
+      margin: 18px 0 8px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #ff98c0;
+    }
+
+    .note {
+      font-size: 11px;
+      color: #ffbfd8;
+      opacity: 0.9;
+      margin-bottom: 6px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px 16px;
+    }
+
+    .item {
+      padding: 6px 0;
+      border-bottom: 1px dashed rgba(255, 128, 170, 0.3);
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .item-name {
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .item-price {
+      font-size: 13px;
+      font-weight: 600;
+      color: #ffd3ea;
+      white-space: nowrap;
+    }
+
+    .item-sub {
+      font-size: 11px;
+      color: #ffd7ed;
+      opacity: 0.85;
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    /* Table style for shot / bottle price lists */
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    .price-table th,
+    .price-table td {
+      padding: 5px 2px;
+    }
+
+    .price-table th {
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 600;
+      font-size: 10px;
+      color: #ffb7d4;
+      border-bottom: 1px solid rgba(255, 135, 180, 0.4);
+    }
+
+    .price-table td:nth-child(1) {
+      font-weight: 500;
+    }
+
+    .price-table td:nth-child(2),
+    .price-table td:nth-child(3) {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: radial-gradient(circle at 0 0, #ff7aa8, #b3003f);
+      box-shadow: 0 0 10px rgba(255, 90, 150, 0.8);
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 10px;
+      margin-top: 20px;
+      color: #ffb7d4;
+      opacity: 0.9;
+    }
+
+    @media (min-width: 720px) {
+      body {
+        padding: 30px 24px;
+      }
+      header {
+        margin-bottom: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand-main">CECILL</div>
+      <div class="brand-tagline">STRIP CLUB</div>
+      <div class="divider"></div>
+      <span class="pill">Set Menu</span>
+    </header>
+
+    <!-- SET MENU -->
+    <section>
+      <h2 class="section-title">Vodka Sets</h2>
+      <div class="grid">
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Absolute</span>
+            <span class="item-price">500K</span>
+          </div>
+          <div class="item-sub">
+            Soft drink – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Finlandia</span>
+            <span class="item-price">470K</span>
+          </div>
+          <div class="item-sub">
+            Soft drink – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Beluga</span>
+            <span class="item-price">700K</span>
+          </div>
+          <div class="item-sub">
+            Soft drink – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Grey Goose</span>
+            <span class="item-price">700K</span>
+          </div>
+          <div class="item-sub">
+            Soft drink – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group-title">Whiskey Sets</h3>
+      <div class="note">
+        All whiskey sets include: Soft drink – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+      </div>
+      <div class="grid">
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Jack Daniels</span>
+            <span class="item-price">550K</span>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Jameson</span>
+            <span class="item-price">600K</span>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Wild Turkey</span>
+            <span class="item-price">600K</span>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Chivas Regal</span>
+            <span class="item-price">640K</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group-title">Tequila Sets</h3>
+      <div class="grid">
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Sierra</span>
+            <span class="item-price">480K</span>
+          </div>
+          <div class="item-sub">
+            Soft drink – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group-title">Gin Sets</h3>
+      <div class="note">
+        All gin sets include: Tonic – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+      </div>
+      <div class="grid">
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Gordons</span>
+            <span class="item-price">500K</span>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Bulldog</span>
+            <span class="item-price">625K</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group-title">Jagermeister Sets</h3>
+      <div class="grid">
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Jagermeister Set</span>
+            <span class="item-price">540K</span>
+          </div>
+          <div class="item-sub">
+            Red Bull – 3 · Water – 3 · Tip – 5 · Snack / Fruit – 1
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group-title">Beer Sets</h3>
+      <div class="grid">
+        <div class="item">
+          <div class="item-header">
+            <span class="item-name">Beer Set</span>
+            <span class="item-price">430K</span>
+          </div>
+          <div class="item-sub">
+            Beer – 10 · Snack / Fruit – 1 · Tip – 8
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- A LA CARTE PAGE -->
+  <div class="page">
+    <header>
+      <div class="brand-main">CECILL</div>
+      <div class="brand-tagline">STRIP CLUB</div>
+      <div class="divider"></div>
+      <span class="pill">Menu</span>
+    </header>
+
+    <section>
+      <h2 class="section-title">Bottled Beer</h2>
+      <table class="price-table">
+        <thead>
+        <tr>
+          <th>Beer</th>
+          <th>Price</th>
+          <th></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Heineken</td>
+          <td>17K</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Asahi</td>
+          <td>22K</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Corona Extra</td>
+          <td>20K</td>
+          <td></td>
+        </tr>
+        </tbody>
+      </table>
+
+      <h2 class="section-title">Vodka</h2>
+      <table class="price-table">
+        <thead>
+        <tr>
+          <th>Vodka</th>
+          <th>Shot</th>
+          <th>Bottle</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Eden</td>
+          <td>15K</td>
+          <td>135K</td>
+        </tr>
+        <tr>
+          <td>Absolute</td>
+          <td>20K</td>
+          <td>275K</td>
+        </tr>
+        <tr>
+          <td>Finlandia</td>
+          <td>20K</td>
+          <td>275K</td>
+        </tr>
+        <tr>
+          <td>Beluga</td>
+          <td>36K</td>
+          <td>495K</td>
+        </tr>
+        <tr>
+          <td>Greygoose</td>
+          <td>36K</td>
+          <td>495K</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <h2 class="section-title">Whiskey</h2>
+      <table class="price-table">
+        <thead>
+        <tr>
+          <th>Whiskey</th>
+          <th>Shot</th>
+          <th>Bottle</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Ballantines</td>
+          <td>25K</td>
+          <td>275K</td>
+        </tr>
+        <tr>
+          <td>Jack Daniels</td>
+          <td>28K</td>
+          <td>330K</td>
+        </tr>
+        <tr>
+          <td>Jack Daniels Honey</td>
+          <td>28K</td>
+          <td>360K</td>
+        </tr>
+        <tr>
+          <td>Jameson</td>
+          <td>30K</td>
+          <td>385K</td>
+        </tr>
+        <tr>
+          <td>Johnnie Walker Black</td>
+          <td>35K</td>
+          <td>440K</td>
+        </tr>
+        <tr>
+          <td>Johnnie Walker Blue</td>
+          <td></td>
+          <td>2.2M</td>
+        </tr>
+        <tr>
+          <td>Wild Turkey</td>
+          <td>35K</td>
+          <td>385K</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <h2 class="section-title">Cognac</h2>
+      <table class="price-table">
+        <thead>
+        <tr>
+          <th>Cognac</th>
+          <th>Shot</th>
+          <th>Bottle</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Hennessy VS</td>
+          <td>40K</td>
+          <td>495K</td>
+        </tr>
+        <tr>
+          <td>Hennessy VSOP</td>
+          <td>45K</td>
+          <td>605K</td>
+        </tr>
+        <tr>
+          <td>Hennessy XO</td>
+          <td></td>
+          <td>2M</td>
+        </tr>
+        <tr>
+          <td>Remy Martin VSOP</td>
+          <td></td>
+          <td>550K</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <h2 class="section-title">Single Malt Whiskey</h2>
+      <table class="price-table">
+        <thead>
+        <tr>
+          <th>Single Malt</th>
+          <th>Shot</th>
+          <th>Bottle</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Glenmorangie</td>
+          <td>40K</td>
+          <td>550K</td>
+        </tr>
+        <tr>
+          <td>Glenmorangie 12Y</td>
+          <td>45K</td>
+          <td>660K</td>
+        </tr>
+        <tr>
+          <td>Glenmorangie Nectar D’or</td>
+          <td></td>
+          <td>925K</td>
+        </tr>
+        </tbody>
+      </table>
+
+      <h2 class="section-title">Champagne</h2>
+      <table class="price-table">
+        <thead>
+        <tr>
+          <th>Champagne</th>
+          <th></th>
+          <th>Bottle</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Moet Chandon</td>
+          <td></td>
+          <td>550K</td>
+        </tr>
+        <tr>
+          <td>Moet Chandon Rose</td>
+          <td></td>
+          <td>660K</td>
+        </tr>
+        <tr>
+          <td>Dom Perignon</td>
+          <td></td>
+          <td>2.2M</td>
+        </tr>
+        <tr>
+          <td>Dom Perignon Rose</td>
+          <td></td>
+          <td>3.3M</td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      Prices are shown in local currency (K / M).<br/>
+      Cecill Strip Club – Nightly Service &amp; Bottle Menu.
+    </footer>
+  </div>
+</body>
+</html>
